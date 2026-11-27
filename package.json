@@ -1,0 +1,17 @@
+{
+  "name": "meridian-website",
+  "version": "1.0.0",
+  "description": "Scroll-driven WebGL flight from the launch pad to the edge of the Solar System",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "cd dist && python3 -m http.server 8080"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0"
+  },
+  "private": true,
+  "type": "module"
+}
